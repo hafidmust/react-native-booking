@@ -38,18 +38,12 @@ A comprehensive React Native mobile application for facility booking and managem
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd ttest
+   cd react-native-booking
    ```
 
 2. **Install dependencies**
    ```bash
    npm install
-   ```
-
-3. **Configure environment**
-   ```bash
-   # Create .env file
-   echo "API_BASE_URL=your_api_base_url" > .env
    ```
 
 4. **Start development server**
